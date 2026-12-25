@@ -4,7 +4,8 @@ Code, model weights and extracted evaluation data for:
 
 > **Recovering atmospheric dynamics from atmospheric composition snapshots
 > using machine learning.** Sudhanshu Pandey, NASA Jet Propulsion
-> Laboratory / Caltech. (Manuscript under review.)
+> Laboratory / Caltech. (Preprint:
+> <https://doi.org/10.21203/rs.3.rs-10781568/v1>)
 
 This package lets a reviewer or reader **re-run the paper's evaluations from
 the released model weights on the released data and reproduce the reported
@@ -37,6 +38,10 @@ original analysis pipeline; the packaged pipeline reproduces them to 4
 decimal places).
 
 ## Standard evaluation (Zenodo data, reviewer-sized)
+
+> **Not available yet:** the 12 GB dataset for this evaluation (Zenodo record
+> 21516391) has not been published, so `fetch_data.py` cannot download it for
+> now. The quick start above does not need it.
 
 ```bash
 python scripts/fetch_data.py --record 21516391       # ~12 GB (stride-4 GEOS-CF + TEMPO)
